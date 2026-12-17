@@ -1,0 +1,6 @@
+{
+  "name": "7.77 크로노 — 정밀 타이밍 게임",
+  "description": "정확히 7.77초에 스톱워치를 멈추는 정밀 타이밍 아케이드 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
